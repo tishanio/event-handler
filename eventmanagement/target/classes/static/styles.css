@@ -1,0 +1,5 @@
+body { background:#f8f9fa }
+.table-secondary { opacity: 0.85 }
+.table-warning { opacity: 0.95 }
+#eventsTable td, #eventsTable th { vertical-align: middle }
+#alertPlaceholder { position: fixed; top: 1rem; right: 1rem; z-index: 1080 }
